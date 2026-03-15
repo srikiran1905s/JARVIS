@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+motor
+pydantic
+scikit-learn
+langchain
+langchain-community
+pandas
+numpy
+python-dotenv
+httpx
